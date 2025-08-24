@@ -7,10 +7,10 @@
 ---
 
 ## 🚀 Projects
-- **[Real-Time Chat Application](#)**  
+- **[Real-Time Chat Application](#) https://github.com/saikrishna-chary/ChatApplication **  
   Built with **Django Channels, Redis, MySQL** – supports one-to-one & group messaging, media sharing, message deletion, and smart timestamps.  
 
-- **[Hospital Management System](#)**  
+- **[Hospital Management System](#) https://github.com/saikrishna-chary/hospital_management **  
   Developed with **Django + MySQL** – role-based login for Admin, Doctors, and Patients, with appointment booking and dashboards.  
 
 ---
